@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ODIN — Create Account</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Main two-column section -->
+<main class="signup-wrap">
+
+<!-- LEFT: background image panel -->
+<div class="signup-image">
+<img src="images 4/fern.jpg" alt="Fern background">
+
+<div class="brand">
+<img src="images 4/odin-lined.png" alt="Odin logo" class="brand-logo">
+<span class="brand-name">ODIN</span>
+</div>
+<div class="image-credit"></div>
+</div>
+
+<!-- RIGHT: Form panel wrapper -->
+<div class="signup-form-panel">
+
+<div class="info-section">
+<p class="tagline">
+This is not a real online service! You know you need something
+like this in your life to help you realize your deepest dreams.
+Sign up now to get started.
+</p>
+<p class="tagline-emphasis">You <em>know</em> you want to.</p>
+</div>
+
+<!-- Form -->
+<form action="YOUR_FORM_ENDPOINT_HERE" method="POST" class="signup-form">
+<h2 class="form-heading">Let's do this!</h2>
+
+<div class="form-row">
+<div class="form-group">
+<label for="firstName">First Name</label>
+<input type="text" id="firstName" name="firstName" required>
+</div>
+<div class="form-group">
+<label for="lastName">Last Name</label>
+<input type="text" id="lastName" name="lastName" required>
+</div>
+</div>
+
+<div class="form-row">
+<div class="form-group">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required>
+</div>
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone">
+</div>
+</div>
+
+<div class="form-row">
+<div class="form-group">
+<label for="password">Password</label>
+<input type="password" id="password" name="password" required minlength="8">
+</div>
+<div class="form-group">
+<label for="confirmPassword">Confirm Password</label>
+<input type="password" id="confirmPassword" name="confirmPassword" required minlength="8">
+</div>
+</div>
+
+<button type="submit" class="create-btn">Create Account</button>
+
+<p class="login-link">Already have an account? <a href="/login">Log in</a></p>
+
+</form>
+
+</div> <!-- End of signup-form-panel -->
+
+</main>
+
+</body>
+
+</html>

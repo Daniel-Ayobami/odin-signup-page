@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background: #fff;
+  color: #222;
+}
+
+/* ===== MAIN LAYOUT ===== */
+
+.signup-wrap {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Left side: Background image panel */
+.signup-image {
+    position: relative;
+    width: 40%;
+    min-height: 100vh;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.signup-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Right side of the page */
+.signup-form-panel {
+    width: 60%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    background: #f8f9fa;
+    color: #222;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ODIN branding overlay on the fern */
+.signup-image .brand {
+    position: absolute;
+    top: 25%; /* Moves it higher up towards the top-middle like the reference */
+    left: 0%;
+    width: 100%;
+
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent darkbanner background */
+    padding: 20px 0; /* Adds height to the banner strip */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    z-index: 10;
+}
+
+.brand-logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    background: transparent;
+}
+
+.brand-name {
+    color: white;
+    font-weight: 700;
+    letter-spacing: 4px;
+    font-size: 35px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* Info banner styling */
+.info-section {
+    background: rgba(0, 0, 0, 0.03);
+    padding: 30px 40px;
+    margin-bottom: 30px;
+    border-top: 1px solid #e5e5e5;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.tagline {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.tagline-emphasis {
+  font-size: 13px;
+}
+
+/* Form styling */
+.signup-form {
+    padding: 0 40px 40px 40px;
+}
+
+.form-heading {
+  font-size: 15px;
+  font-weight: 600;
+  color: #4a7c3c;
+  margin-bottom: 16px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.form-group input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  outline: none;
+  background: #fff;
+}
+
+.form-group input:focus {
+  border-color: #4a7c3c;
+  box-shadow: 0 0 0 2px rgba(74,124,60,0.15);
+}
+
+.create-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  background: #4a7c3c;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.create-btn:hover {
+  background: #3d6631;
+}
+
+.login-link {
+  margin-top: 14px;
+  font-size: 12px;
+  text-align: center;
+  color: #555;
+}
+
+.login-link a {
+  color: #4a7c3c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* ---- Responsive: stack on small screens ---- */
+@media (max-width: 640px) {
+  .signup-wrap {
+    flex-direction: column;
+  }
+  .signup-image {
+    width: 100%;
+    min-height: 220px;
+  }
+  .signup-form-panel {
+    width: 100%;
+    padding: 0;
+  }
+  .info-section, .signup-form {
+    padding: 20px;
+  }
+}
